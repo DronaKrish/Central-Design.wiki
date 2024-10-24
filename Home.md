@@ -1,2 +1,2 @@
 Welcome to the Central-Design wiki!
- New Page Comtent
+ New Page Content
